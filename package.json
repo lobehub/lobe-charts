@@ -184,6 +184,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitest/coverage-v8": "~1.2.2",
     "commitlint": "^19.8.1",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "cross-env": "^10.1.0",
     "dpdm": "^3.15.1",
     "eslint": "^10.12.0",
